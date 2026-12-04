@@ -1,6 +1,5 @@
+<img width="1983" height="793" alt="Aperture" src="https://github.com/user-attachments/assets/41176a2b-c607-4cec-825d-a569c8c523fe" />
 <div align="center">
-
-<img src="docs/aperture.png" width="88" height="88" alt="Aperture app icon" />
 
 <h1>Aperture</h1>
 <p><strong>A little more life at the top of your Mac.</strong><br />
