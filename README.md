@@ -1,35 +1,60 @@
 <div align="center">
 
-<img src="docs/aperture.png" width="88" height="88" alt="Aperture app icon" />
+<img src="docs/aperture-banner.png" width="1200" alt="Aperture — A little more life at the top of your Mac. A violet Mac display shows the expanded notch music player and the music-and-calendar Duo view." />
 
-<h1>Aperture</h1>
-<p><strong>A little more life at the top of your Mac.</strong><br />
-Music, your next event, quick file transfers, and useful status updates—within reach at the notch.</p>
+<p>Music, your next event, quick file transfers, and useful status updates—within reach at the notch.</p>
 
-<p>Apple silicon · macOS 15+ · Liquid Glass on macOS 26+</p>
+<p>
+  <img src="docs/readme-feature-badges-1.svg" width="420" alt="Apple silicon · macOS 15 or later · Now Playing" />
+  <img src="docs/readme-feature-badges-2.svg" width="420" alt="Lock Screen · File Tray · In-app updates" />
+</p>
 
-<p><a href="#download-and-release-status">Download</a> · <a href="#music-without-the-window-switching">Music</a> · <a href="#your-music-on-the-lock-screen">Lock Screen</a> · <a href="#a-place-to-put-things-for-a-moment">File Tray</a> · <a href="docs/GETTING-STARTED.md">Setup guide</a> · <a href="docs/releases/v0.2.0.md">v0.2.0 preview</a></p>
+<p><a href="#download">Download</a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="#feature-tour">Feature tour</a> · <a href="#versions">All versions</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
 <img src="docs/screenshots/now-playing.gif" width="900" alt="Aperture demonstration: compact artwork expands into the music player, reveals volume, and returns to the notch" />
 
+<p><img src="docs/readme-metadata-badges.svg" alt="Installer: DMG · Channel: GitHub Releases · Guide: Getting started · App: Closed source" /></p>
+
+<p><sub>Native Liquid Glass requires macOS 26 or later.</sub></p>
+
 </div>
 
-## Versions
+## Download
 
-| Version | Status | Details |
-| --- | --- | --- |
-| **v0.3.3** | Public release (recommend) | [Download](https://github.com/jzc9307/Aperture-DyanamicIsland-Mac/releases/tag/v0.3.3) |
-| **v0.3.2** | Public release | [Download](https://github.com/jzc9307/Aperture-DyanamicIsland-Mac/releases/tag/v0.3.2) |
-| **v0.3.1** | Public release | [Download](https://github.com/jzc9307/Aperture-DyanamicIsland-Mac/releases/tag/v0.3.1) |
-| **v0.3.0** | Public release | [Download](https://github.com/jzc9307/Aperture-DyanamicIsland-Mac/releases/tag/v0.3.0) |
-| **v0.2.0** | Public release | [Download](https://github.com/jzc9307/Aperture-DyanamicIsland-Mac/releases/tag/v0.2.0) |
-| **v0.1.0** | Public release | [Download](https://github.com/jzc9307/Aperture-DyanamicIsland-Mac/releases/tag/v0.1.0) · [Changelog](CHANGELOG.md) |
+**[Download Aperture v0.4.0 for Apple silicon](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/download/v0.4.0/Aperture-0.4.0-macOS-arm64.dmg)** · macOS 15 or later
 
-[Download the public release](https://github.com/jzc9307/Aperture-DyanamicIsland-Mac/releases/tag/v0.1.0) · [Read what’s coming in v0.2.0](docs/releases/v0.2.0.md)
+Open the DMG, read **START HERE – Install**, drag Aperture into **Applications**, then launch it. If macOS blocks this non-notarized build, follow the app-specific **Privacy & Security → Open Anyway** steps in the [installation guide](docs/INSTALL-MAC.md).
 
-Open the DMG, drag **Aperture** to **Applications**, and launch it. Click the island to open your activity. Right-click it or use Aperture’s menu to open **Settings**. See the [setup guide](docs/GETTING-STARTED.md) for permissions and gestures.
+[Release notes](docs/releases/v0.4.0.md) · [All release assets](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.4.0) · [Permissions and first steps](docs/GETTING-STARTED.md)
 
-Starting with **v0.3.1**, subsequent updates can be downloaded and installed through **Settings → Update → Download Update → Install & Relaunch**. Users on v0.3.0 or earlier need one manual installation of v0.3.1 to receive this updater.
+## New in v0.4.0
+
+**More music. Cleaner connections. Easier updates.**
+
+- **Apple Music and Spotify:** playback controls, artwork and Up Next from the native app’s exposed queue, including Apple Music Autoplay recommendations.
+- **Four recognizable source rows:** Apple Music, Spotify, Spotify Web and YouTube Music setup in one place. A saved **Connected** link stays connected when you close the player.
+- **Browser playback:** a focused setup sheet uses your existing browser sign-in. Spotify Web can follow supported playback through All Media, without an API key.
+- **Signed background updates:** after installing v0.4.0, future updates can download automatically and install when Aperture quits. **Check for Updates** also lets you install and relaunch immediately.
+- **Small fixes that matter:** artwork stays clear of the physical notch with the compact waveform off, Settings loses its square focus outline, and copyright and license text appear directly in About. Phone Calls has been removed.
+
+<div align="center">
+<img src="docs/screenshots/sources-v040.gif" width="650" alt="Native Source settings demonstration: four provider rows, Spotify Web setup, then a saved Connected state" />
+<p><sub>Choose a source. Connect once. Keep the link when the player closes.</sub></p>
+</div>
+
+Browser support depends on the playback information your browser exposes. Up Next uses the **Apple Music or Spotify Mac app**, not their web players. YouTube Music has a setup entry; live playback compatibility has not yet been verified.
+
+## Feature tour
+
+| Area | What you can do |
+| --- | --- |
+| [Now Playing](#music-without-the-window-switching) | Expand from the notch to see artwork, playback controls, and volume. |
+| [Lock Screen](#your-music-on-the-lock-screen) | See music playback and optional status widgets while your Mac is locked. |
+| [Calendar](#your-day-alongside-your-music) | Check the next event, look through the agenda, or open the month view. |
+| [File Tray](#a-place-to-put-things-for-a-moment) | Drop files within reach and send them with AirDrop when you need to. |
+| [Hidden Bar](#hidden-bar) | Tuck away app icons and reveal them when you need them. |
+| [App rules and shortcuts](#your-apps-your-shortcuts) | Choose when the island appears and reach activities from the keyboard. |
+| [Appearance](#fit-feel-and-appearance) | Adjust how the island fits your display and reacts to your input. |
 
 ## Music without the window-switching
 
@@ -51,19 +76,27 @@ Artwork and a small waveform sit beside the notch while music plays. Open the is
 
 ### One place for multiple sources
 
-Select **Apple Music**, **Spotify**, **Automatic · System**, or **All Media** in Now Playing settings. All Media keeps detected sources together, including paused sessions. Swipe right over the expanded player to switch sources; in Duo, swipe over its left-hand music panel.
+Keep **All Media** selected to follow detected music apps and compatible browser players together, including paused sessions. Prefer one player? Choose **Apple Music**, **Spotify**, or **Automatic · System** instead. Reconnect and Switch Source remain available.
 
-When the selected source stops, another source that is still playing can take over. Music gets priority when music and video are both active. Compatible browser players can also appear when their playback information and controls are exposed to Aperture. Source coverage and available actions vary; Aperture cannot access every session shown by macOS.
+Swipe right over the expanded player to switch sources; in Duo, swipe over the left-hand music panel. When one source stops, another playing source can take over. Music gets priority when music and video are both active.
 
-### A look at what plays next · v0.2.0
+The source rows distinguish **a saved connection** from **what is playing now**. Closing Spotify does not erase its Connected status; the row simply says the Mac app is closed. For browser music, choose Connect, open the web player, sign in there and start a song. No account password is entered into Aperture.
+
+<details>
+<summary><strong>See the Spotify Web setup sheet</strong></summary>
+<br />
+<img src="docs/screenshots/spotify-web-setup.png" width="560" alt="Spotify Web connection sheet with All Media, Device Control and browser playback checks" />
+</details>
+
+### Up Next, before the song changes
 
 <img src="docs/screenshots/up-next.gif" width="900" alt="Up Next preview with the next song’s cover, title and artist, and a five-second countdown ring" />
 
-Near the end of an Apple Music track, **Up Next** can show the next song’s cover, title and artist with a countdown circle. Choose how early it appears in **Settings → Now Playing → Show Up Next before end**: **2–10 seconds**, with **5 seconds** as the default.
+Near the end of an Apple Music or Spotify desktop track, **Up Next** can show the next song’s cover, title and artist with a countdown circle. Choose how early it appears in **Settings → Now Playing → Show Up Next before end**: **2–10 seconds**, with **5 seconds** as the default.
 
-**Music’s Playing Next sidebar must be open.** Aperture reads that exposed queue; it does not guess from playlist order. Repeat-one, paused playback, and stale queue information do not produce a next-song announcement. Artwork availability depends on the local metadata and catalogue match.
+**Keep the source app’s window and its Playing Next / Queue panel open**, with Device Control permission enabled. Aperture reads that exposed queue, including supported Apple Music Autoplay recommendations; it does not guess from playlist order. Repeat-one, paused playback and stale queue information do not produce a next-song announcement. Missing artwork does not hide the preview. Spotify Free may insert an advertisement before a queued song.
 
-### A waveform that follows the sound · v0.2.0 improvements
+### A waveform that follows the sound
 
 Enable **Use live waveform** to visualize system audio across six frequency bands. Bass, midrange, and treble respond independently, and compact and expanded music views receive the same live signal. The artwork supplies the color; darker colors are lifted so the bars remain visible against black.
 
@@ -95,9 +128,9 @@ Widgets enter and dismiss with the lock presentation. On unlock, they leave the 
 
 ## Your day, alongside your music
 
-<img src="docs/screenshots/calendar-duo.gif" width="900" alt="Calendar and Duo demonstration: music and today’s event side by side, an agenda with upcoming days, and the month grid" />
+<img src="docs/screenshots/calendar-browsing.gif" width="900" alt="Native Calendar demonstration moving between the date panel and month grid, then selecting a day to read its agenda" />
 
-**Calendar** shows today’s date and events, with upcoming days in a scrolling agenda. Event cards include their time and, when available, location. Open an event from its card. In v0.3.2, swipe horizontally over the left date area or click the date to open the Calendar widget-style month grid. Choose any date to see that day’s events on the right, including past dates and later months. Scrolling over the right agenda keeps you in Calendar. Optional event indicators can be enabled.
+**Calendar** shows today’s date and events, with upcoming days in a scrolling agenda. Event cards include their time and, when available, location. Open an event from its card. Swipe horizontally over the left date area or click the date to open the Calendar widget-style month grid. Choose any date to see that day’s events on the right, including past dates and later months. Scrolling over the right agenda keeps you in Calendar. Optional event indicators can be enabled.
 
 **Duo** keeps a compact music player and today’s schedule side by side. You can check your next event and control playback in the same panel.
 
@@ -116,37 +149,52 @@ Choose which calendars appear, set event reminders and Quick Peek behavior, and 
 
 Drag files toward the notch to open **File Tray**, or swipe up over the island to open it directly. Add more with **+**, scroll horizontally through the tray, and drag an item back out into a compatible app or Finder folder. Double-click a tile to open its file. Hover over it to reveal the remove button.
 
-Removing a tile removes it from the tray; it does not delete the original file. **v0.2.0 also supports the floating screenshot thumbnail and temporary image drops**, retaining a local copy so the tray item survives after the temporary source disappears. Files stay in the tray when you close and reopen it.
+Removing a tile removes it from the tray; it does not delete the original file. **Floating screenshot thumbnails and temporary image drops are supported**, retaining a local copy so the tray item survives after the temporary source disappears. Files stay in the tray when you close and reopen it.
 
 Use the tray’s AirDrop button to send its files through macOS. Swipe down to return to your activities.
 
-## AirDrop, at the notch · v0.2.0
+## AirDrop, at the notch
 
 <img src="docs/screenshots/airdrop.gif" width="900" alt="AirDrop activity demonstration with a file preview, a small AirDrop badge, an activity ring, and a received confirmation" />
 
-Send files from File Tray or **Settings → AirDrop → Choose Files**. Starting with v0.3.2, macOS handles outgoing recipient selection and transfer progress; Aperture reports errors without claiming Sending or Sent from the picker callbacks. Aperture shows accepted incoming activity, with an option to expand while receiving. When a received file is available, the island can show its thumbnail and a completion state, then clear the activity.
+Send files from File Tray or **Settings → AirDrop → Choose Files**. macOS handles outgoing recipient selection and transfer progress; Aperture reports errors without claiming Sending or Sent from the picker callbacks. Aperture shows accepted incoming activity, with an option to expand while receiving. When a received file is available, the island can show its thumbnail and a completion state, then clear the activity.
 
 **Accept or decline incoming requests in macOS.** The native AirDrop prompt and completion notification remain enabled. Aperture’s ring indicates transfer activity; it is not a measured byte-progress percentage. The file preview becomes available after import, rather than before consent.
 
-## Give the menu bar some room
+## Hidden Bar
 
-<img src="docs/screenshots/menu-bar.gif" width="900" alt="Illustrated guide to revealing hidden application icons and optional menu-bar controls with Aperture’s arrow" />
+Keep the icons you rarely touch out of the way, then bring them back with Aperture’s arrow.
 
-In **Settings → Menu Bar**, enable **Hide app icons**. Use **Only when space is tight** to tuck eligible icons away when the expanded island needs room, or turn it off to start with them tucked away. Optionally include eligible **Siri, Now Playing & Text Input** controls as a second group.
+<div align="center">
+<img src="docs/screenshots/hidden-bar-settings.png" width="700" alt="Aperture’s native Hidden Bar settings: hide app icons, hide only when space is tight, include optional controls, auto-hide delay and island clearance" />
+<p><sub>Hide when the island needs room, or keep eligible icons tucked away until you ask for them.</sub></p>
+</div>
 
-Click the arrow to reveal app icons, click again to reveal a hidden optional-controls group, and click after the final reveal to tuck the groups away. An adjustable **Auto-hide after** delay can do that for you. The separate Aperture icon opens its menu.
+| Set it up | How it feels |
+| --- | --- |
+| **Hide app icons** | Tuck eligible application icons away. |
+| **Only when space is tight** | Make room when the expanded island needs it. Turn this off to keep the group hidden by default. |
+| **Include Siri, Now Playing & Text Input** | Add eligible system controls as a second reveal group. |
+| **Auto-hide after** | Let the revealed icons tuck themselves away after your chosen delay. |
 
-Live Activities, Wi-Fi, Battery, and Control Center are excluded from hiding. Icon support and available space depend on macOS; Aperture does not promise to reorder every app or keep the arrow permanently leftmost. The GIF above is a simplified explanation of the reveal sequence.
+**One arrow, a simple cycle:** reveal app icons → reveal optional controls, if enabled → tuck the groups away. The separate Aperture icon opens the app menu.
 
-## Small updates, when they matter
+Wi-Fi, Battery, Control Center and Live Activities stay available. Which other icons can be hidden depends on macOS and the source app; some icons cannot be reordered.
+
+## Your apps, your shortcuts
+
+Give each app a different rule: show the island normally, keep it compact, or hide it. Add global keyboard shortcuts to reach activities such as File Tray without leaving your current app.
 
 <table>
 <tr>
-<td width="33%"><img src="docs/screenshots/charging.png" alt="Charging notification with a battery indicator" /><br /><strong>Power</strong></td>
-<td width="33%"><img src="docs/screenshots/bluetooth-watch.png" alt="Apple Watch connection notification" /><br /><strong>Connections</strong></td>
-<td width="33%"><img src="docs/screenshots/gaming-focus.png" alt="Gaming Focus notification" /><br /><strong>Focus</strong></td>
+<td width="50%"><img src="docs/screenshots/app-rules-v040.png" alt="Native App Rules settings with fictional example rules for compact and hidden island visibility" /><br /><strong>Visibility that fits the app</strong><br />Keep the island useful while you work or present.</td>
+<td width="50%"><img src="docs/screenshots/shortcuts-v040.png" alt="Native Keyboard Shortcuts settings for the island, File Tray, next activity and next media source" /><br /><strong>Reach it from the keyboard</strong><br />Assign the shortcuts that suit your workflow.</td>
 </tr>
 </table>
+
+## Small updates, when they matter
+
+<img src="docs/screenshots/status-v040.gif" width="900" alt="Native compact island demonstrations cycling through charging, headphones connected and Focus enabled" />
 
 See charging and low-battery updates, recognized Bluetooth connections, Focus changes, and volume or brightness adjustments at the notch. Watches, mice, keyboards, controllers and audio devices have device-specific symbols. Focus options let you choose which notification types remain allowed and whether a Focus glyph replaces the waveform.
 
@@ -158,8 +206,26 @@ Choose **Black, Clear, Glass, or Half Glass** for the expanded island. Adjust wi
 
 The idle island responds gently to the pointer. You can also enable hover-to-expand, set its delay, tune spring response and damping, and use trackpad haptics on compatible hardware. Visibility options cover full-screen apps, gaming, and Mission Control.
 
+## Versions
+
+| Version | Download and details |
+| --- | --- |
+| **v0.4.0 · Latest** | [Download](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.4.0) · [What’s new](docs/releases/v0.4.0.md) |
+| v0.3.3 | [Release](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.3.3) |
+| v0.3.2 | [Release](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.3.2) |
+| v0.3.1 | [Release](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.3.1) |
+| v0.3.0 | [Release](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.3.0) |
+| v0.2.0 | [Release](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.2.0) |
+| v0.1.0 | [Release](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.1.0) |
+
+Users on **v0.3.1–v0.3.3** can install v0.4.0 through their existing **Download Update → Install & Relaunch** flow. Earlier versions need one manual installation. Background downloads and installation on quit apply to future updates after v0.4.0 is installed, with automatic updating enabled. macOS may still ask for approval.
+
 ---
 
-**About these visuals:** feature demos use fictional tracks, original sample artwork, sample events, and disposable files. They are generated from Aperture’s interface; the menu-bar GIF is a schematic. Glass appearance varies with your wallpaper and macOS version. These are not recordings of a personal desktop.
+**About these visuals:** demonstrations are rendered from Aperture’s native views with fictional tracks, sample events, disposable files and staged connection states. The Hidden Bar image shows its actual configuration interface. These illustrate the UI rather than recording sign-in, transfer speed or a personal desktop. Glass appearance varies with the wallpaper and macOS version.
 
 For permissions and feature setup, read [Getting started](docs/GETTING-STARTED.md). Aperture is closed source; this repository contains documentation and release information. [Third-party notices](docs/THIRD-PARTY-NOTICES.txt).
+
+## License
+
+Copyright © 2026 jzc9307. Aperture is proprietary software; official releases may be installed and used under [LICENSE.txt](LICENSE.txt). Third-party components retain their own licenses.

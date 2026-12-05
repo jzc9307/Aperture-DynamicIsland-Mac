@@ -1,0 +1,25 @@
+Aperture — Proprietary Software License
+Copyright (c) 2026 jzc9307. All rights reserved.
+
+Permission is granted to download, install, and use official, unmodified
+Aperture releases on Macs that you own or control.
+
+Aperture is closed-source software. This license does not grant permission
+to redistribute, sell, sublicense, modify, or reuse Aperture's proprietary
+code, branding, or artwork without prior written permission from the
+copyright holder, except where applicable law provides otherwise.
+
+Viewing or forking this public GitHub repository as permitted by GitHub's
+terms does not grant a separate license to reuse its proprietary contents.
+
+Third-party components remain subject to their respective licenses. Their
+notices and applicable license texts are provided separately and are not
+restricted by this license.
+
+The software is provided "AS IS", without warranties of any kind, to the
+extent permitted by applicable law. The copyright holder is not liable for
+claims or damages arising from use of the software to the extent permitted
+by applicable law. Rights that cannot legally be excluded are unaffected.
+
+Official releases and permission requests:
+https://github.com/jzc9307/Aperture-DyanamicIsland-Mac

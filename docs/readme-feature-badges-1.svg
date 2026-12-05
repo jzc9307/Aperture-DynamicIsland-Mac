@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="55" viewBox="0 0 446 55" role="img" aria-label="Apple silicon, macOS 15+, Now playing">
+  <title>Apple silicon, macOS 15+, Now playing</title>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing=".42">
+    <g transform="translate(0 4)">
+      <rect width="142" height="45" rx="9" fill="#263043"/>
+      <rect x=".5" y=".5" width="141" height="44" rx="8.5" fill="none" stroke="#FFFFFF" stroke-opacity=".13"/>
+      <g transform="translate(10 13)" fill="none" stroke="#DDE8FD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="10" height="10" rx="2"/><path d="M8 2.5V5m4-2.5V5M8 15v2.5m4-2.5v2.5M2.5 8H5m-2.5 4H5m10-4h2.5M15 12h2.5"/></g>
+      <text x="84" y="27" fill="#DDE8FD" text-anchor="middle">APPLE SILICON</text>
+    </g>
+    <g transform="translate(152 4)">
+      <rect width="142" height="45" rx="9" fill="#29374D"/>
+      <rect x=".5" y=".5" width="141" height="44" rx="8.5" fill="none" stroke="#FFFFFF" stroke-opacity=".13"/>
+      <g transform="translate(10 13)" fill="none" stroke="#DFEEFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.75" width="15" height="10.5" rx="2"/><path d="M7 17h6m-3-2.75V17M2.5 7h15"/></g>
+      <text x="84" y="27" fill="#DFEEFF" text-anchor="middle">MACOS 15+</text>
+    </g>
+    <g transform="translate(304 4)">
+      <rect width="142" height="45" rx="9" fill="#402D46"/>
+      <rect x=".5" y=".5" width="141" height="44" rx="8.5" fill="none" stroke="#FFFFFF" stroke-opacity=".13"/>
+      <g transform="translate(10 13)" fill="none" stroke="#F1DCF5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5V5.25l7.5-2v9.25"/><ellipse cx="5.75" cy="14.5" rx="2.25" ry="1.75"/><ellipse cx="13.25" cy="12.5" rx="2.25" ry="1.75"/></g>
+      <text x="84" y="27" fill="#F1DCF5" text-anchor="middle">NOW PLAYING</text>
+    </g>
+  </g>
+</svg>

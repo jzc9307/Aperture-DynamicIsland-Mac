@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.0 — 6 December 2026
+
+- Provider links remain Connected after the player quits and across Aperture relaunches; current playback availability is shown separately.
+- Added a Settings menu icon and a cleaner four-logo Source section with connection status, native app connection actions and compact browser setup sheets. Existing source options and controls remain.
+- Added bounded Spotify Web player discovery through browser accessibility without embedding API credentials. YouTube Music has its own browser setup row and URL identification. Browser integration availability depends on the exposed player; native Up Next behavior is retained.
+
+- Removed Phone Calls and fixed the Settings sidebar focus outline.
+- Fixed Up Next for Apple Music Autoplay recommendations and Spotify desktop queues, including separate Music title/artist elements and Spotify rows with multiple artists. Added Spotify connection/setup and supported-control handling.
+- Added signed Sparkle ZIP/appcast updates with background downloads and install on quit.
+- Added detailed DMG installation/Open Anyway instructions, copyright and inline About licensing, and repository LICENSE.txt.
+- Fixed compact artwork crossing into the physical notch when its waveform is hidden.
+
+
 ## 0.3.3 — local candidate
 
 - Reconcile lock state after wake and recover stale lock-UI hints when unlock notifications are missed; clean up protected widget windows before desktop restoration.
