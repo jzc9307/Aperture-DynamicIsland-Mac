@@ -3,6 +3,8 @@
 
 <img src="docs/aperture.png" width="88" height="88" alt="Aperture app icon" />
 
+<h1>Aperture</h1>
+
 <p>Music, your next event, quick file transfers, and useful status updates—within reach at the notch.</p>
 
 <p>
