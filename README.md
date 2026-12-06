@@ -22,11 +22,11 @@
 
 ## Download
 
-**[Download Aperture v0.4.0 for Apple silicon](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/download/v0.4.0/Aperture-0.4.0-macOS-arm64.dmg)** · macOS 15 or later
+**[Download Aperture v0.5.0 for Apple silicon](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/download/v0.5.0/Aperture-0.5.0-macOS-arm64.dmg)** · macOS 15 or later
 
 Open the DMG, read **START HERE – Install**, drag Aperture into **Applications**, then launch it. If macOS blocks this non-notarized build, follow the app-specific **Privacy & Security → Open Anyway** steps in the [installation guide](docs/INSTALL-MAC.md).
 
-[Release notes](docs/releases/v0.4.0.md) · [All release assets](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.4.0) · [Permissions and first steps](docs/GETTING-STARTED.md)
+[Release notes](docs/releases/v0.5.0.md) · [All release assets](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.4.0) · [Permissions and first steps](docs/GETTING-STARTED.md)
 
 ## In development · v0.5.0
 
