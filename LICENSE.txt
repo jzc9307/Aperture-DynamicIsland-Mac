@@ -1,5 +1,5 @@
 Aperture — Proprietary Software License
-Copyright (c) 2026 jzc9307. All rights reserved.
+Copyright (c) 2026 jzc9307 and Darwinzy Studio. All rights reserved.
 
 Permission is granted to download, install, and use official, unmodified
 Aperture releases on Macs that you own or control.

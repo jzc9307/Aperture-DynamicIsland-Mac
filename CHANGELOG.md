@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.0 — local candidate
+
+- Keep Aperture attached while reducing its footprint around crowded application menus.
+- Defer Hidden Bar auto-hide/reordering during menu interaction and clarify reveal labels.
+- Add recognized slideshow handling plus manual Presentation Mode.
+- Add multi-file selection/dragging, selected actions and missing-entry cleanup to File Tray.
+- Use the corrected repository in signed update endpoints and packaging.
+- Add Darwinzy Studio branding and dual copyright attribution.
+- Show visual What’s New on first launch and once per newer version, with manual reopening.
+
+
 ## 0.4.0 — 6 December 2026
 
 - Provider links remain Connected after the player quits and across Aperture relaunches; current playback availability is shown separately.

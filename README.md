@@ -28,6 +28,12 @@ Open the DMG, read **START HERE – Install**, drag Aperture into **Applications
 
 [Release notes](docs/releases/v0.4.0.md) · [All release assets](https://github.com/jzc9307/Aperture-DynamicIsland-Mac/releases/tag/v0.4.0) · [Permissions and first steps](docs/GETTING-STARTED.md)
 
+## In development · v0.5.0
+
+An anchored, menu-aware notch; calmer Hidden Bar behavior; presentation controls; multi-file File Tray; and a visual What’s New window from **Darwinzy Studio**. [Preview the changes](docs/releases/v0.5.0.md). v0.4.0 remains the published download until v0.5.0 is released.
+
+<img src="docs/screenshots/whats-new-v050.png" width="800" alt="Preview of Aperture v0.5.0’s native What’s New window with darwinzy above STUDIO" />
+
 ## New in v0.4.0
 
 **More music. Cleaner connections. Easier updates.**
@@ -229,4 +235,4 @@ For permissions and feature setup, read [Getting started](docs/GETTING-STARTED.m
 
 ## License
 
-Copyright © 2026 jzc9307. Aperture is proprietary software; official releases may be installed and used under [LICENSE.txt](LICENSE.txt). Third-party components retain their own licenses.
+Copyright © 2026 jzc9307 and Darwinzy Studio. Aperture is proprietary software; official releases may be installed and used under [LICENSE.txt](LICENSE.txt). Third-party components retain their own licenses.
