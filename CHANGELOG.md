@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.5.2 — local candidate
+
+- Preserve the curved notch shoulders and remove the visible inner glass rim in Clear, Glass and Half Glass.
+- Fit the month calendar to its week count with consistent bottom spacing.
+- Smooth player expansion by removing the separate moving-cover transition.
+- Show Next in Playlist for ordered Apple Music playback when the sidebar is closed. AutoPlay previews use the open Playing Next sidebar.
+
+## 0.5.1 — local candidate
+
+- Make crowded-menu adaptation disabled by default for new and upgrading users.
+- Reset the inherited enabled value once; preserve a subsequent explicit opt-in across relaunches.
+- Reuse the existing v0.5.0 What’s New introduction and pictures.
+
+
 ## 0.5.0 — local candidate
 
 - Keep Aperture attached while reducing its footprint around crowded application menus.
