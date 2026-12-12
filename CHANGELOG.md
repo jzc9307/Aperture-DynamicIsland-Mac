@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0
+
+- Refine Now Playing expansion so album artwork moves with the notch player. Show Explicit and Dolby Atmos badges when the source provides them.
+- Add an animated Hello and interactive Aperture Tour. Update What’s New with four feature previews.
+- Add Compress, Reveal in Finder and Copy Paths actions for File Tray selections.
+- Expand Lock Screen artwork to the display edges, with motion for supported covers, a clock that adapts to the artwork, and an opaque extension using the cover’s colors.
+- Keep expanded artwork through brief metadata gaps when skipping tracks.
+
+[See the v0.6.0 release notes](docs/releases/v0.6.0.md).
+
 ## 0.5.2 — local candidate
 
 - Preserve the curved notch shoulders and remove the visible inner glass rim in Clear, Glass and Half Glass.

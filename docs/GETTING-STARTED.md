@@ -1,10 +1,12 @@
 # Getting started with Aperture
 
-This guide covers the current interface. **v0.2.0 is unreleased**; Up Next, AirDrop activity and screenshot-drop improvements described here are development-preview features. See the [version notes](releases/v0.2.0.md).
+This guide covers Aperture v0.6.0. See the [release notes](releases/v0.6.0.md) and [installation guide](INSTALL-MAC.md).
 
 ## Install and open Settings
 
 Open the downloaded DMG, drag **Aperture** into **Applications**, and launch it. Use the Aperture menu or right-click the island to open **Settings**. Choose your display and preferred idle activity in Settings. Apple silicon and macOS 15+ are required; native Liquid Glass appearance requires macOS 26+.
+
+On first launch, the animated Hello opens Aperture Tour. Choose **Next** to try the player, Calendar, File Tray and Lock Screen previews, or skip and configure them later. Replay **Aperture Tour…** and **What’s New…** from the menu bar.
 
 Click the compact island to expand it. Move the pointer away to let an unpinned activity close. Hover-to-expand is a separate option: when enabled, it waits for your selected hover delay before opening the full panel. The small pointer feedback does not require full hover expansion.
 
@@ -24,14 +26,14 @@ Turn on **Use live waveform** and approve system-audio access if macOS requests 
 
 Turn the option off to use the decorative playback animation. If live mode is selected but the audio service is unavailable, it does not silently substitute decorative motion. Check the status message beneath the settings card.
 
-### Up Next · v0.2.0
+### Up Next
 
-1. Play a song in Apple Music and open Music’s **Playing Next** sidebar.
+1. Play a song in Apple Music or Spotify and open the **Playing Next** sidebar or **Queue** panel.
 2. Enable **Up Next peek** in Aperture’s Now Playing settings.
 3. Set **Show Up Next before end** between **2 and 10 seconds**. New settings default to **5 seconds**.
 4. Near the end, the compact island shows the next track and countdown when current queue data is available.
 
-The sidebar must remain exposed. Repeat-one, paused playback and stale queue information suppress the peek. Aperture does not infer the next track from playlist order. Artwork is matched from local Music metadata or Apple’s catalogue; private/local tracks and unmatched editions may have no cover.
+The sidebar supplies the actual queue, including Apple Music AutoPlay picks when exposed. With Music’s sidebar closed, supported ordered playback can show **Next in Playlist**. Repeat-one, paused playback and stale queue data suppress the peek. Artwork is matched from local Music metadata or Apple’s catalogue; private/local tracks and unmatched editions may have no cover.
 
 **Quick Peek** is different: it briefly shows information when the current track changes. Its **Peek duration** setting does not change the Up Next countdown.
 
@@ -51,7 +53,7 @@ The smaller status widgets are configured separately. Choose battery, connected 
 
 **Show on screen saver** allows the lock presentation during the screen saver. Status badges hide while the screen saver is active. Lock/unlock sounds and the keep-awake duration are optional. Widgets dismiss on unlock, followed by the notch’s unlock animation.
 
-The system clock and authentication belong to macOS. Aperture adds widgets rather than replacing the Lock Screen. Animated Apple Music album artwork is not currently included.
+Tap the cover to expand the artwork across the Lock Screen. In expanded mode, the clock adapts to the cover and the player moves down. Tap outside the player to return. Turn on **Motion artwork** for supported Apple Music covers. macOS handles authentication.
 
 ## Calendar and Duo
 
@@ -65,11 +67,13 @@ For mapped events, the optional time-to-leave feature uses Apple Maps, your tran
 
 Drag a file toward the notch, use **+** in the tray, or swipe up over the island. Scroll sideways through the items. Double-click a tile to open it; drag it out into a compatible app or Finder folder. Hover to reveal the remove button. Swipe down to return to activities.
 
-Removing a tile removes the tray entry, not the original file. In v0.2.0, dragging the floating screenshot thumbnail or a temporary image stores a retained copy under Aperture’s local Application Support storage. That copy keeps the tray item available after the original temporary file disappears. Import errors appear in the tray.
+Removing a tile removes the tray entry, not the original file. Dragging the floating screenshot thumbnail or a temporary image stores a retained copy under Aperture’s local Application Support storage. That copy keeps the tray item available after the original temporary file disappears. Import errors appear in the tray.
 
-### Sending and receiving AirDrop · v0.2.0
+Use **⌘** to select items, **⇧** to select a range and **Space** for Quick Look. Use **•••** to compress the selection, reveal it in Finder or copy its paths.
 
-Use the tray’s AirDrop button to send its files, or use **Settings → AirDrop → Choose Files**. Choose a recipient in macOS. In v0.3.2, follow outgoing progress and completion in macOS AirDrop. Aperture does not treat opening or cancelling the recipient picker as a transfer. **Expand while receiving** controls the incoming activity panel.
+### Sending and receiving AirDrop
+
+Use the tray’s AirDrop button to send its files, or use **Settings → AirDrop → Choose Files**. Choose a recipient in macOS. Follow outgoing progress and completion in macOS AirDrop. Aperture does not treat opening or cancelling the recipient picker as a transfer. **Expand while receiving** controls the incoming activity panel.
 
 Accept or decline incoming requests in the **native macOS prompt**. Aperture does not replace it or suppress the native completion notification. A received preview is available after import. The activity ring is not a measured transfer percentage.
 
@@ -102,7 +106,5 @@ Enable access for the features you choose. The app reports connection or permiss
 | Weather / time to leave | Selected city coordinates for Open-Meteo; mapped event locations for Apple Maps. |
 | Up Next catalogue artwork | Song/artist metadata sent to Apple’s catalogue search, with matching album editions and artwork downloads. |
 | Updates | GitHub release metadata when you use Check for Updates. |
-
-Phone-call controls remain experimental and still need real incoming/outgoing validation. They are not presented as a verified release feature in this guide.
 
 [Back to the visual feature guide](../README.md)
